@@ -1,6 +1,8 @@
 
 # 🇸🇾 Syria 3D – Liberation Anniversary
+## Project Preview
 
+![Syria 3D](IMG_7173.jpeg)
 ## About the Project
 
 A 3D animated map of Syria, created to commemorate the second anniversary of Liberation Day, December 8, 2026.
